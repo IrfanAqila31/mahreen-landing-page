@@ -29,15 +29,15 @@ import techCompanySvg from "../assets/tech company-amico.svg";
         >
           <a
             href="#cta"
-            class="bg-red-600 text-white hover:bg-red-700 px-6 py-3 lg:px-8 lg:py-3.5 rounded-full font-bold text-base lg:text-lg shadow-lg hover:shadow-red-500/30 transition-all duration-300 hover:-translate-y-1 w-full sm:w-auto text-center"
+            class="bg-red-600 text-white hover:bg-red-700 px-6 py-3 lg:px-8 lg:py-3.5 rounded-full font-bold text-base md:text-sm lg:text-lg shadow-lg hover:shadow-red-500/30 transition-all duration-300 hover:-translate-y-1 w-full sm:w-auto text-center"
           >
             Mulai Bergerak
           </a>
           <a
             href="#tentang"
-            class="bg-white text-slate-700 border-2 border-slate-200 hover:border-slate-300 hover:bg-slate-50 px-6 py-3 lg:px-8 lg:py-3.5 rounded-full font-bold text-base lg:text-lg shadow-sm transition-all duration-300 hover:-translate-y-1 w-full sm:w-auto text-center"
+            class="bg-white text-slate-700 border-2 border-slate-200 hover:border-slate-300 hover:bg-slate-50 px-6 py-3 lg:px-8 lg:py-3.5 rounded-full font-bold text-base md:text-sm lg:text-lg shadow-sm transition-all duration-300 hover:-translate-y-1 w-full sm:w-auto text-center"
           >
-            Tentang Kami
+            Tentang Program
           </a>
         </div>
       </div>

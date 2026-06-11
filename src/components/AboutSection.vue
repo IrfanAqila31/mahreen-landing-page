@@ -26,18 +26,19 @@
         </h2>
 
         <p class="text-lg text-slate-600 mb-5 leading-relaxed">
-          Program
+          Banyak ide hebat dari anak muda yang sayangnya hanya berakhir menjadi
+          wacana. Program
           <strong class="text-slate-800">Berkarya untuk Indonesia</strong> hadir
-          sebagai ruang inkubasi bagi generasi muda yang ingin mengubah ide-ide
-          brilian menjadi solusi teknologi nyata. Kami percaya bahwa kreativitas
-          tanpa batas, jika dipadukan dengan eksekusi yang tepat, dapat
-          menciptakan dampak positif bagi masyarakat luas.
+          untuk mengubah hal tersebut. Kami percaya bahwa kreativitas dan
+          teknologi, jika dipadukan, mampu memecahkan berbagai masalah di
+          sekitar kita.
         </p>
 
         <p class="text-lg text-slate-600 mb-8 leading-relaxed">
-          Di sini, kamu tidak hanya akan belajar secara teoritis, tetapi
-          langsung terjun mengeksekusi proyek dan membangun ekosistem digital
-          bersama talenta-talenta terbaik negeri.
+          Fokus utama kita adalah eksekusi. Kamu tidak akan berjalan sendirian,
+          bersama talenta-talenta terbaik dari berbagai daerah, kita akan
+          merancang, membangun, dan melahirkan solusi teknologi yang berdampak
+          nyata bagi masyarakat luas.
         </p>
       </div>
     </div>
