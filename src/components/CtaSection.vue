@@ -14,7 +14,7 @@
       </p>
 
       <button
-        class="bg-white text-red-600 hover:bg-slate-100 px-10 py-4 rounded-full font-bold text-base shadow-lg transition-transform hover:-translate-y-1 w-full sm:w-auto"
+        class="bg-white text-red-600 hover:bg-slate-100 px-10 py-4 rounded-full font-bold text-base shadow-lg transition-transform hover:-translate-y-1 w-full sm:w-auto cursor-pointer"
       >
         Gabung Gerakan Ini
       </button>
