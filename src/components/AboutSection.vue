@@ -26,19 +26,21 @@
         </h2>
 
         <p class="text-lg text-slate-600 mb-5 leading-relaxed">
-          Banyak ide hebat dari anak muda yang sayangnya hanya berakhir menjadi
-          wacana. Program
+          Program
           <strong class="text-slate-800">Berkarya untuk Indonesia</strong> hadir
-          untuk mengubah hal tersebut. Kami percaya bahwa kreativitas dan
-          teknologi, jika dipadukan, mampu memecahkan berbagai masalah di
-          sekitar kita.
+          untuk mengumpulkan anak-anak muda mulai dari kreator, desainer, sampai
+          developer yang punya satu tujuan untuk menciptakan karya bersama. Kami
+          menyadari bahwa produk yang hebat itu tidak hanya butuh teknologi yang
+          rumit, tapi tentang bagaimana karya tersebut bisa benar-benar menjawab
+          kebutuhan orang banyak.
         </p>
 
         <p class="text-lg text-slate-600 mb-8 leading-relaxed">
-          Fokus utama kita adalah eksekusi. Kamu tidak akan berjalan sendirian,
-          bersama talenta-talenta terbaik dari berbagai daerah, kita akan
-          merancang, membangun, dan melahirkan solusi teknologi yang berdampak
-          nyata bagi masyarakat luas.
+          Di sini, gagasanmu tidak akan cuma berakhir di kertas coretan. Kamu
+          akan langsung praktik kerja tim bersama teman-teman dari berbagai
+          daerah. Tantangannya jelas, yaitu mengubah ide mentah menjadi inovasi
+          digital yang nyata, mengeksekusi kodenya sampai berjalan lancar, dan
+          merilis produk yang siap digunakan.
         </p>
       </div>
     </div>

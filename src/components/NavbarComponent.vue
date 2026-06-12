@@ -12,9 +12,9 @@ const isMobileMenuOpen = ref(false);
     >
       <a
         href="#"
-        class="text-xl md:text-2xl font-bold text-slate-900"
+        class="text-lg md:text-xl font-bold text-slate-900"
         aria-label="Logo Mahreen"
-        >Mah<span class="text-red-600">reen</span></a
+        >Mahreen <span class="text-red-600">Indonesia</span></a
       >
       <div class="hidden md:flex items-center space-x-8">
         <a
@@ -37,7 +37,7 @@ const isMobileMenuOpen = ref(false);
 
       <button
         @click="isMobileMenuOpen = !isMobileMenuOpen"
-        class="md:hidden text-slate-700 hover:text-red-600 focus:outline-none p-1"
+        class="md:hidden text-slate-700 hover:text-red-600 transition duration-500 focus:outline-none p-1"
         aria-label="Buka Menu Utama"
       >
         <svg

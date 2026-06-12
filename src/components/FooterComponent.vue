@@ -10,7 +10,7 @@
           href="#"
           class="text-2xl font-bold text-white tracking-tight inline-block mb-1"
         >
-          Mah<span class="text-red-500">reen</span>
+          Mahreen <span class="text-red-500">Indonesia</span>
         </a>
         <p class="text-sm text-slate-400">
           &copy; {{ new Date().getFullYear() }} Mahreen. Berkarya untuk
